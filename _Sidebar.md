@@ -6,7 +6,7 @@
   * [Installing the Scratch Offline Editor](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Scratch-Offline-Editor)
 * [Installing s2aio](https://github.com/MrYsLab/s2aio/wiki/Installing-s2aio)
   * [Installed File Locations]()
-* [Starting s2aio](https://github.com/MrYsLab/s2aio/wiki/Starting-s2aio-for-Scratch)
+* [Starting s2aio](https://github.com/MrYsLab/s2aio/wiki/Starting-s2aio)
   * [Starting and customizing s2aio for Scratch](https://github.com/MrYsLab/s2aio/wiki/Starting-s2aio-for-Scratch)
   * [Starting and customizing s2aio for Snap!]()
 * [s2aio Programming Blocks]()
