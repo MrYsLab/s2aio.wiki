@@ -1,0 +1,1 @@
+I do not have access to a MAC, but believe that instructions and discussions for Linux should also be relevant for MAC users. If you find that the Linux information is not correct for MAC, please let me know, and I will correct the documentation for MAC specifics.
