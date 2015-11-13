@@ -4,8 +4,8 @@ If you have Python 2.7 installed, you do not need to remove it.
 
 **You must use Python 3.5 to run s2aio** 
 
-If there is a checkbox to add Python 3.5 to your path, make sure it is checked before proceeding with the installation.
+During the installation process, if there is a checkbox to add Python 3.5 to your path, make sure it is checked before proceeding with the installation.
 
 ![](https://github.com/MrYsLab/s2aio/blob/master/images/pythonInstall.png)
 
-To verify that Python was installed properly and that it is on your PATH, after installation, open a command window and type: **python -V**. You should see **Python 3.5.0** or something similar.
+After installation, open a command window and type: **python -V**. You should see **Python 3.5.0** or something similar.
