@@ -8,4 +8,4 @@ For **Linux users**, open a terminal window and type:
 
 **sudo pip3 install s2aio**
 
-This command will install s2aio and all of its required libraries.
+This command will install s2aio and all of its required libraries. An executable file will be installed on the execution path for easy startup. See
