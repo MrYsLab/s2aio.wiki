@@ -1,1 +1,0 @@
-For Windows and Mac users, 
