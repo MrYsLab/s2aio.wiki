@@ -1,5 +1,5 @@
 * [Home](https://github.com/MrYsLab/s2aio/wiki)
-* [A Note To Mac Users]()
+* [A Note To MAC Users]()
 * Before You Install s2aio
   * [Installing Python 3.5](https://github.com/MrYsLab/s2aio/wiki/Installing-Python-3.5)
   * [Installing the Arduino IDE](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Arduino-IDE)
