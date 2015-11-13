@@ -3,3 +3,5 @@
 
 # **The Arduino Hardware Extension**
 # **For the Scratch 2.0 Offline Editor**
+
+# These pages are under construction
