@@ -8,7 +8,7 @@ Open the IDE and from the **Tools** menu,  select the **Board** type and **Port*
 
 Next, from the **File/Examples/01.Basics** menu, select the **Blink** sketch and upload it to the Arduino to verify that you can communicate with the Arduino.
 
-For linux users, if you are having trouble upload the sketch, you may have to add yourself to the _dialout_ group. To do this, open a terminal window and type:
+For Linux users, if you are having trouble upload the sketch, you may have to add yourself to the _dialout_ group. To do this, open a terminal window and type:
 
 sudo usermod -a -G dialout YOUR_USER_NAME
 
