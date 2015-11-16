@@ -16,4 +16,7 @@ optional arguments:
 
 **IMPORTANT NOTE:** The language option is only available for Scratch clients.
 
-For details on starting s2aio for Scratch click [here](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Scratch).For details on starting s2aio for Snap! click [here]().
+For details on starting s2aio for Scratch click [here](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Scratch).
+
+For details on starting s2aio for Snap! click [here]
+(https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!).
