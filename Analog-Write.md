@@ -14,6 +14,6 @@ Enter the pin number and PWM value in the range of 0-255.
 | 0 | No Error |
 | 4-1 | The pin number specified is not an integer value |
 | 4-2 | The pin number specified is not a valid pin number |
-| 4-3 | This pin does not support PWM |
+| 4-3 | Pin is not configured for PWM output |
 | 4-4 | The PWM value must be an integer
 | 4-5 | The PWM value must be in the range of 0-255
