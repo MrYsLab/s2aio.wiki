@@ -19,6 +19,8 @@ On the right side of the block is an Enable/Disable drop down list. These values
 
 IMPORTANT NOTE: The Arduino pins are described at the hardware level as being members of an 8 pin port group. Disabling or Enabling a pin will affect all eight members of the pin's group.
 
+Configuring for Tone and Servo operation can interfere with PWM operation. Tone will interfere with PWM output on pins 3 and 11 (on boards other than the Mega). On boards other than the Mega, servo configuration PWM functionality on pins 9 and 10. On the Mega, it may interfere with PWM on pins 10 and 11.
+
 ###Debugging Values
 | Debugger Value | Explanation |
 |  -------------- |  ------------ |
