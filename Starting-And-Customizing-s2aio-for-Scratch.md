@@ -62,7 +62,7 @@ To change the default startup language from English, change:
 `scratch_language = 1`
 
 To 
-`scratch_language = **LANGUAGE OF YOUR CHOICE**`
+`scratch_language = LANGUAGE OF YOUR CHOICE`
 
 So for example if you wish the default language to be French edit this line to read:
 
