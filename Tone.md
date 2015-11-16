@@ -10,6 +10,8 @@ Enter the pin number and PWM value in the range of 0-255.
 | Debugger Value | Explanation |
 |  -------------- |  ------------ |
 | 0 | No Error |
-| 3-1 | The pin number specified is not an integer value |
-| 3-2 | The pin number specified is not a valid pin number |
-| 3-3 | The pin is not configured for digital output |
+| 5-1 | Pin Number Must Be Specified as an Integer
+| 5-2 | Pin number is not valid
+| 5-3 | Pin was not properly configured for Tone
+| 5-4 | Frequency must be specified as an integer
+| 5-5 | Duration must be specified as an integer
