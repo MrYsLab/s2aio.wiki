@@ -6,5 +6,5 @@ If no options are specified, and the [configuration file]() is left unmodified, 
 
 
 
-For Snap! users, see Starting s2aio for Snap!
+For Snap! users, see [Starting s2aio for Snap!](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!)
 
