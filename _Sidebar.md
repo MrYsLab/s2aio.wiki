@@ -17,7 +17,7 @@
   * [Tone](https://github.com/MrYsLab/s2aio/wiki/Tone)
   * [No Tone](https://github.com/MrYsLab/s2aio/wiki/No-Tone)
   * [Servo](https://github.com/MrYsLab/s2aio/wiki/Servo)
-  * [Analog Read]()
+  * [Analog Read](https://github.com/MrYsLab/s2aio/wiki/Analog-Read)
   * [Digital Read]()
   * [Debugger]()
 * Programming Tips
