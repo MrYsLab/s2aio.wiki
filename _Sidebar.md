@@ -12,7 +12,7 @@
 * [s2aio Programming Blocks]()
   * [Analog Pin Configuration](https://github.com/MrYsLab/s2aio/wiki/Analog-Pin-Configuration)
   * [Digital Pin Configuration](https://github.com/MrYsLab/s2aio/wiki/Digital-Pin-Configuration)
-  * [Analog Write (PWM)]()
+  * [Analog Write (PWM)](https://github.com/MrYsLab/s2aio/wiki/Analog-Write)
   * [Digital Write]()
   * [Tone]()
   * [No Tone]()
