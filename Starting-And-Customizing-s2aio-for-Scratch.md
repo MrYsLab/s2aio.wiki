@@ -31,6 +31,7 @@ Note: The Scratch client option will auto detect when the Scratch editor is clos
 By default, Scratch is started using English language programming blocks. To have Scratch begin using a different language, use this option. The language option is specified with a number as shown above. 
 
 So for example if you wish to start Scratch with the programming blocks for the French language, you would start s2aio with:
+
 `
 s2aio -l 5
 `
