@@ -11,7 +11,7 @@
   * [Starting and customizing s2aio for Snap!]()
 * [s2aio Programming Blocks]()
   * [Analog Pin Configuration](https://github.com/MrYsLab/s2aio/wiki/Analog-Pin-Configuration-Block)
-  * [Digital Pin Configuration](https://github.com/MrYsLab/s2aio/blob/master/images/blocks/digitalPin.png)
+  * [Digital Pin Configuration]()
   * [Analog Write (PWM)]()
   * [Digital Write]()
   * [Tone]()
