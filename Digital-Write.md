@@ -1,8 +1,5 @@
 ![](https://github.com/MrYsLab/s2aio/blob/master/images/blocks/digitalWrite.png)
 
-![](https://github.com/MrYsLab/s2aio/blob/master/images/blocks/analogWrite.png)
-
-
 
 **Snap! tab location**: Sensing tab.
 
@@ -16,4 +13,4 @@ Enter the pin number and PWM value in the range of 0-255.
 | 0 | No Error |
 | 3-1 | The pin number specified is not an integer value |
 | 3-2 | The pin number specified is not a valid pin number |
-| 3-3 | This pin does not support PWM |
+| 3-3 |  Pin is not configured for digital output |
