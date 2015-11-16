@@ -4,7 +4,9 @@
 
 This command block configures a pin for Tone output.
 
-Enter the pin number and PWM value in the range of 0-255. 
+Enter the pin number and and frequency and duration values.
+
+A duration of zero will leave the tone activated. Use the no tone command block to deactivate.
  
 ###Debugging Values
 | Debugger Value | Explanation |
