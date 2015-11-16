@@ -2,7 +2,17 @@
 From a command or terminal window, simply type:
 **s2aio**
 
-This will start Snap! and load the Snap! editor from the internet into your browser.
+This will start Snap! and load the Snap! editor into your browser from the Internet URL.
+
+To import a Snap! specific project for the desired language, in a terminal or command window type:
+
+`s2aio -v`
+
+Using the Python path returned, The Snap! project files are found in the **Snap!Files** directory. To go into that directory, type:
+
+`cd Snap*`
+
+to avoid having to escape the ! in the name.
 
 ## Command Line Options
 
