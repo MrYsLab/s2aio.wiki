@@ -1,14 +1,17 @@
 The s2aio command accepts the following options:
 ```
-usage: s2aio [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT]
+usage: s2aio [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT] [-b BASE_PATH]
 
 optional arguments:
-  -h, --help   show this help message and exit
-  -c CLIENT    default = scratch [scratch | snap | no_client]
-  -l LANGUAGE  1=English(default) 2=Chinese(zh-CN) 3=Chinese(zh-TW)
-               4=Dutch(NL) 5=French(FR) 6=German(DE) 7=Greek(GR) 8=Korean(KO)
-               9=Italian(IT) 10=Portuguese(PT) 11=Spanish(ES)
-  -p COMPORT   Arduino COM port - e.g. /dev/ttyACMO or COM3
+  -h, --help    show this help message and exit
+  -c CLIENT     default = scratch [scratch | snap | no_client]
+  -l LANGUAGE   1=English(default) 2=Chinese(zh-CN) 3=Chinese(zh-TW)
+                4=Dutch(NL) 5=French(FR) 6=German(DE) 7=Greek(GR) 8=Korean(KO)
+                9=Italian(IT) 10=Portuguese(PT) 11=Spanish(ES)
+  -p COMPORT    Arduino COM port - e.g. /dev/ttyACMO or COM3
+  -b BASE_PATH  Python File Path - e.g. /usr/local/lib/python3.5/dist-
+                packages/s2aio
+
 ```
 * CLIENT
 
@@ -27,4 +30,11 @@ Normally, s2aio auto-detects the Arduino comport. It does this for Windows, Linu
 For example, if you wish to use COM24 in Windows, you would start the program with the following command:
 ```
 s2aio -p COM24
+```
+
+* BASE_PATH
+
+The installation directory for the s2aio package files is auto-detected. If you wish to override auto-detection, use this option to explicitly specify the base path directory for the package.
+```
+s2aio -b /usr/local/lib/python3.5/dist-packages/s2aio
 ```
