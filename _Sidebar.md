@@ -15,7 +15,7 @@
   * [Analog Write (PWM)](https://github.com/MrYsLab/s2aio/wiki/Analog-Write)
   * [Digital Write](https://github.com/MrYsLab/s2aio/wiki/Digital-Write)
   * [Tone](https://github.com/MrYsLab/s2aio/wiki/Tone)
-  * [No Tone]()
+  * [No Tone](https://github.com/MrYsLab/s2aio/wiki/No-Tone)
   * [Servo]()
   * [Analog Read]()
   * [Digital Read]()
