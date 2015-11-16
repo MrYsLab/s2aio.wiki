@@ -13,7 +13,7 @@
   * [Analog Pin Configuration](https://github.com/MrYsLab/s2aio/wiki/Analog-Pin-Configuration)
   * [Digital Pin Configuration](https://github.com/MrYsLab/s2aio/wiki/Digital-Pin-Configuration)
   * [Analog Write (PWM)](https://github.com/MrYsLab/s2aio/wiki/Analog-Write)
-  * [Digital Write]()
+  * [Digital Write](https://github.com/MrYsLab/s2aio/wiki/Digital-Write)
   * [Tone]()
   * [No Tone]()
   * [Servo]()
