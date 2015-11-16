@@ -16,7 +16,7 @@
   * [Digital Write](https://github.com/MrYsLab/s2aio/wiki/Digital-Write)
   * [Tone](https://github.com/MrYsLab/s2aio/wiki/Tone)
   * [No Tone](https://github.com/MrYsLab/s2aio/wiki/No-Tone)
-  * [Servo]()
+  * [Servo](https://github.com/MrYsLab/s2aio/wiki/Servo)
   * [Analog Read]()
   * [Digital Read]()
   * [Debugger]()
