@@ -13,39 +13,8 @@ optional arguments:
                 packages/s2aio
   -v            Print version and Python path
 ```
-* CLIENT
 
-  The client option determines if Scratch, Snap! or neither is automatically started after s2aio initializes. The "no_client" option allows the user to manually start the client of their choice.
+**IMPORTANT NOTE:** The language option is only available for Scratch clients.
 
-* LANGUAGE
-
-  This option is for Scratch only. The default language selected for the s2aio programming blocks is English. Another language can be selected at start up by using the -l option. This option uses a number to specify the language. So for example, if you would like to start Scratch with French programming blocks, you would start s2aio with the following command:
-```
-s2aio -l 5
-```
-The default language can be changed by modifying the configuration file as described [here]().
-* COMPORT
-
-Normally, s2aio auto-detects the Arduino comport. It does this for Windows, Linux and MAC. If for some reason, the port is not detected properly, you can use this option to explicitly select the comport.
-For example, if you wish to use COM24 in Windows, you would start the program with the following command:
-```
-s2aio -p COM24
-```
-
-* BASE_PATH
-
-The installation directory for the s2aio package files is auto-detected. If you wish to override auto-detection, use this option to explicitly specify the base path directory for the package.
-```
-s2aio -b /usr/local/lib/python3.5/dist-packages/s2aio
-```
-
-* -v
-
-This will print the s2aio version number, release date, and path to the s2aio library files
-
-```
-~$ s2aio -v
-
-s2aio version 1.4 - 16 Nov 2015
-Python path = /usr/local/lib/python3.5/dist-packages/s2aio
-```
+For details on starting s2aio for Scratch click [here]().
+For details on starting s2aio for Snap! click [here]().
