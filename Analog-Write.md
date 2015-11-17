@@ -7,6 +7,8 @@
 This command block configures a pin for PWM output.
 
 Enter the pin number and PWM value in the range of 0-255. 
+
+SPECIAL NOTE: Configuring pins, other than this pin, for Tone or Servo operation can interfere with PWM operation. Tone will interfere with PWM output on pins 3 and 11 (on boards other than the Mega). On boards other than the Mega, servo configuration will interfere with PWM functionality on pins 9 and 10. On the Mega, it may interfere with PWM on pins 10 and 11.
  
 ###Debugging Values
 | Debugger Value | Explanation |
