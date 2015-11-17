@@ -15,7 +15,7 @@ Enter the pin number and click on the drop down list at the right side of the bl
 | Tone | Output |
 | Sonar | Input |
 
-To use either Tone or Sonar, FirmataPlus is required to be uploaded to the Arduino. 
+To use either Tone or Sonar, FirmataPlus is required to be uploaded to the Arduino. Instructions for installing FirmataPlus can be found [here](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino).
 
 On the right side of the block is an Enable/Disable drop down list. These values are effective only for Input type modes. If enabled (the default), the data changes for the pin will be reported. If disabled, no data changes for the pin will be reported.
 
