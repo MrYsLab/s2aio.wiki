@@ -19,7 +19,7 @@ To use either Tone or Sonar, FirmataPlus is required to be uploaded to the Ardui
 
 On the right side of the block is an Enable/Disable drop down list. These values are effective only for Input type modes. If enabled (the default), the data changes for the pin will be reported. If disabled, no data changes for the pin will be reported to the [Digital Read block](https://github.com/MrYsLab/s2aio/wiki/Digital-Read).
 
-If a pin is configured for sonar input, its data values are retrieved using the [Digital Read block.](https://github.com/MrYsLab/s2aio/wiki/Digital-Read)
+If the pin is configured for sonar input, its data values are retrieved using the [Digital Read block.](https://github.com/MrYsLab/s2aio/wiki/Digital-Read)
 
 IMPORTANT NOTE: The Arduino pins are described at the hardware level as being members of an 8 pin port group. Disabling or Enabling an input pin will affect all eight members of the pin's group.
 
