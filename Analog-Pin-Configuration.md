@@ -6,7 +6,7 @@ This command block configures an analog input pin (pins marked with an Arduino'A
 
 Enter the pin number without the letter 'A', for example to enter pin A5, just enter 5.
 
-The drop down list on the left side allows you to select whether or not you wish to be able to read data changes with the 
+The drop down list on the left side of this block allows you to select whether or not to have data changes reported to the [Analog Read block](https://github.com/MrYsLab/s2aio/wiki/Analog-Read). 
 
 For analog pins, unlike digital pins, enable/disable is specific to the designated pin and not a group of pins.
 
