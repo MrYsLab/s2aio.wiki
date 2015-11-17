@@ -52,6 +52,15 @@ Example:
 
 `s2aio -b /usr/local/lib/python3.5/dist-packages/s2aio`
 
+### VERSION OPTION
+The -v option will print both the s2aio version number and the Python path to the s2aio library files.
+```
+~$ s2aio -v
+
+s2aio version 1.4 - 16 Nov 2015
+Python path = /usr/local/lib/python3.5/dist-packages/s2aio
+```
+
 ## Customizing s2aio Startup Behavior
 The s2aio library contains a file called **configuration.cfg** that is located in the **configuration** directory of the library. 
 
