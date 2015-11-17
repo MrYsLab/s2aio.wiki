@@ -12,3 +12,9 @@ Snap! does not offer a check box, so the block can be placed in a loop or tested
 
 ![](https://github.com/MrYsLab/s2aio/blob/master/images/examples/snapDebug.png)
 
+Error codes are shown for each block on their description pages.
+
+A full list of error codes can be found [here.](https://github.com/MrYsLab/s2aio/blob/master/s2aio/miscellaneous/errors.txt)
+
+## Using the Debugger Block
+
