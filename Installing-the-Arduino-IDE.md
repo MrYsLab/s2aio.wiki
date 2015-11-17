@@ -13,3 +13,5 @@ For Linux users, if you are having trouble upload the sketch, you may have to ad
 sudo usermod -a -G dialout YOUR_USER_NAME
 
 Log out of linux and log back in, then open the IDE and verify that you can upload the Blink sketch.
+
+Once that is successful, upload StandardFirmata (supplied with the Arduino IDE) or FirmataPlus. Instructions to load FirmataPlus can be found [here](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino). To use either the sonar or tone features of s2aio, FirmataPlus is required to be uploaded to the Arduino.
