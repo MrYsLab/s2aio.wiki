@@ -2,7 +2,7 @@
 
 **Snap! tab location**: Sensing tab.
 
-This reporter block will report the latest digital value for the selected pin. Its value is normally "assigned" to a data block for use and read in a loop. A small delay is sometimes added to the loop to lessen the burden on the CPU.
+This reporter block will report the latest digital value for the selected pin. Its value is normally "assigned" to a data block for use and read in a loop. A small delay is sometimes added to the loop to lessen the burden on the CPU. The data value may also be tested using a conditional block, e.g. If/Then.
 
 If a pin has been configured for sonar operation, the latest sonar value is reported using this block.
 
