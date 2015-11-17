@@ -5,7 +5,7 @@
 
 This command block configures a pin for Digital output.
 
-Enter the pin number and PWM value in the range of 0-255. 
+Enter the pin number and select either zero or one from the right hand side drop down list. 
  
 ###Debugging Values
 | Debugger Value | Explanation |
