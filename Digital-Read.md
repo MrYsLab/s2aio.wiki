@@ -1,1 +1,17 @@
 ![](https://github.com/MrYsLab/s2aio/blob/master/images/blocks/digitalRead.png)
+
+**Snap! tab location**: Sensing tab.
+
+This reporter block will report the latest digital value for the selected pin. Its value is normally "assigned" to a data block for use and read in a loop. A small delay is sometimes added to the loop to lessen the burden on the CPU.
+
+![](https://github.com/MrYsLab/s2aio/blob/master/images/examples/analogRead.png)
+
+
+###Debugging Values
+| Debugger Value | Explanation |
+|  -------------- |  ------------ |
+| 0 | No Error |
+| 9-1 | The pin number specified is not an integer value |
+| 9-2 | The pin number specified is not a valid analog pin number |
+| 9-3 | The pin is not configured for analog input operation |
+
