@@ -62,7 +62,7 @@ Python path = /usr/local/lib/python3.5/dist-packages/s2aio
 ```
 
 ## Customizing s2aio Startup Behavior
-The s2aio library contains a file called **configuration.cfg** that is located in the **configuration** directory of the library. 
+The s2aio library contains a file called **configuration.cfg** that is located in the **configuration** directory of the library. Using the path shown above, the configuration file would be found in the /usr/local/lib/python3.5/dist-packages/s2aio/configuration directory. The path for your system may be different. Use the -v option to determine the path.
 
 Before making any changes to this file, it is strongly suggested that you make a backup copy of the file.
 
