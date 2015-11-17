@@ -2,7 +2,7 @@
 
 **Snap! tab location**: Sensing tab.
 
-This command block configures an analog input pin (pins marked with an Arduino'A' designator).
+This command block configures an analog input pin (pins marked with an Arduino 'A' designator).
 
 Enter the pin number without the letter 'A', for example to enter pin A5, just enter 5.
 
