@@ -2,7 +2,7 @@
 From a command or terminal window, simply type:
 **s2aio**
 
-This will start Scratch and the default English language programming block will be installed in the More Block tab of the editor. 
+This will start Scratch and the default English language programming blocks will be installed in the _**More Blocks**_ tab of the editor. 
 
 ## Command Line Options
 
@@ -22,13 +22,13 @@ optional arguments:
   -v            Print version and Python path
 ```
 ### CLIENT OPTION
-The default client is **Scratch**. If you wish to launch **Snap!** on your internet browser, use the -c snap option. For more information on using Snap!, see [Starting s2aio for Snap!](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!)
+The default client is **Scratch**. If you wish to launch **Snap!** on your internet browser, use the _**-c snap**_ option. For more information on using Snap!, see [Starting s2aio for Snap!](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!)
 If you want to launch a client manually, select the no_client option. 
 
 Note: The Scratch client option will auto detect when the Scratch editor is closed. Within 2 seconds, s2aio will close as well. If you select no_client, this feature is disabled.
 
 ### LANGUAGE OPTION
-By default, Scratch is started using English language programming blocks. To have Scratch begin using a different language, use this option. The language option is specified with a number as shown above. 
+By default, Scratch is started using English language programming blocks. To have Scratch initialize with a different language set, use the language option. Select the language ID from the choices shown above.
 
 So for example if you wish to start Scratch with the programming blocks for the French language, you would start s2aio with:
 
@@ -41,7 +41,7 @@ Please note that the option is the letter 'l' and not the numeral 1.
 If you would like to set the default language to something other than English, please see **_"Customizing s2aio Startup Behavior"_** below
 
 ### COMPORT OPTION
-The program will automatically detect the Arduino COM PORT. If you wish to explicitly use a different COM PORT, use this option. 
+The program will automatically detect the Arduino COM PORT. If you wish to explicitly set the COM PORT, use this option. 
 So for example, to start s2aio for COM23, you would type:
 
 `s2aio -p COM23`
@@ -51,6 +51,15 @@ The program automatically determines where the s2aio library files were installe
 Example:
 
 `s2aio -b /usr/local/lib/python3.5/dist-packages/s2aio`
+
+### VERSION OPTION
+The -v option will print both the s2aio version number and the Python path to the s2aio library files.
+```
+~$ s2aio -v
+
+s2aio version 1.4 - 16 Nov 2015
+Python path = /usr/local/lib/python3.5/dist-packages/s2aio
+```
 
 ## Customizing s2aio Startup Behavior
 The s2aio library contains a file called **configuration.cfg** that is located in the **configuration** directory of the library. 
