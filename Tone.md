@@ -6,7 +6,7 @@ This command block will play a tone at the frequency and duration specified.
 
 Entering a duration of zero will leave the tone activated. Use the no tone command block to deactivate.
 
-You must configure the pin for tone operation by using the 
+You must configure the pin for tone operation by using the [Digital Pin Configuration Block](https://github.com/MrYsLab/s2aio/wiki/Digital-Pin-Configuration) before using this block.
  
 ###Debugging Values
 | Debugger Value | Explanation |
