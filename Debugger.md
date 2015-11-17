@@ -10,4 +10,5 @@ There is a small check box next to the debugger block on the blocks palette. Che
 ### For Snap
 Snap! does not offer a check box, so the block can be placed in a loop or tested with an if/then statement block for error.
 
-![]
+![](https://github.com/MrYsLab/s2aio/blob/master/images/examples/snapDebug.png)
+
