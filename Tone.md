@@ -2,11 +2,11 @@
 
 **Snap! tab location**: Sound tab.
 
-This command block configures a pin for Tone output.
+This command block will play a tone at the frequency and duration specified.
 
-Enter the pin number and and frequency and duration values.
+Entering a duration of zero will leave the tone activated. Use the no tone command block to deactivate.
 
-A duration of zero will leave the tone activated. Use the no tone command block to deactivate.
+You must configure the pin for tone operation by using the 
  
 ###Debugging Values
 | Debugger Value | Explanation |
