@@ -6,4 +6,5 @@ The trigger and echo pins are wired together and a single wire is connected to a
 
 The pin is enabled using the Digital Pin Configuration block, selecting Sonar mode. Sonar data is monitored using using a Read Digital block.
 
-FirmataPlus must be uploaded to the Arduino, for this feature to work.
+[FirmataPlus](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)  must be uploaded to the Arduino, for this feature to work.
+
