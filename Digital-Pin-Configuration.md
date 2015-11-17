@@ -17,9 +17,9 @@ Enter the pin number and click on the drop down list at the right side of the bl
 
 To use either Tone or Sonar, FirmataPlus is required to be uploaded to the Arduino. Instructions for installing FirmataPlus can be found [here](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino).
 
-On the right side of the block is an Enable/Disable drop down list. These values are effective only for Input type modes. If enabled (the default), the data changes for the pin will be reported. If disabled, no data changes for the pin will be reported to the [Digital Read block]().
+On the right side of the block is an Enable/Disable drop down list. These values are effective only for Input type modes. If enabled (the default), the data changes for the pin will be reported. If disabled, no data changes for the pin will be reported to the [Digital Read block](https://github.com/MrYsLab/s2aio/wiki/Digital-Read).
 
-IMPORTANT NOTE: The Arduino pins are described at the hardware level as being members of an 8 pin port group. Disabling or Enabling a pin will affect all eight members of the pin's group.
+IMPORTANT NOTE: The Arduino pins are described at the hardware level as being members of an 8 pin port group. Disabling or Enabling an input pin will affect all eight members of the pin's group.
 
 SPECIAL NOTE: Configuring for Tone and Servo operation can interfere with PWM operation. Tone will interfere with PWM output on pins 3 and 11 (on boards other than the Mega). On boards other than the Mega, servo configuration will interfere with PWM functionality on pins 9 and 10. On the Mega, it may interfere with PWM on pins 10 and 11.
 
