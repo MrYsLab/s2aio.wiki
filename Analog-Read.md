@@ -2,7 +2,7 @@
 
 **Snap! tab location**: Sensing tab.
 
-This reporter block will report the latest analog value for the selected pin. Its valud is normally "assigned" to a data block for use and read in a loop. A small delay is sometimes added to the loop to lessen the burden on the CPU.
+This reporter block will report the latest analog value for the selected pin. Its value is normally "assigned" to a data block for use and read in a loop. A small delay is sometimes added to the loop to lessen the burden on the CPU.
 
 ![](https://github.com/MrYsLab/s2aio/blob/master/images/examples/analogRead.png)
 
