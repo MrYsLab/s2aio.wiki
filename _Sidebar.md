@@ -19,5 +19,5 @@
   * [Digital Read](https://github.com/MrYsLab/s2aio/wiki/Digital-Read)
   * [Debugger](https://github.com/MrYsLab/s2aio/wiki/Debugger)
 * Examples
-  * [Blink]()
+  * [Blink](https://github.com/MrYsLab/s2aio/wiki/Blink)
   * [Using a Sonar Device](https://github.com/MrYsLab/s2aio/wiki/Using-a-Sonar-Device)
