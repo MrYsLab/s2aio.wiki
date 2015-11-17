@@ -20,4 +20,4 @@
   * [Debugger](https://github.com/MrYsLab/s2aio/wiki/Debugger)
 * Examples
   * [Blink]()
-  * [Using a Sonar Device]()
+  * [Using a Sonar Device](https://github.com/MrYsLab/s2aio/wiki/Using-a-Sonar-Device)
