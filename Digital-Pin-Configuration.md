@@ -15,11 +15,13 @@ Enter the pin number and click on the drop down list at the right side of the bl
 | Tone | Output |
 | Sonar | Input |
 
+To use either Tone or Sonar, FirmataPlus is required to be uploaded to the Arduino. 
+
 On the right side of the block is an Enable/Disable drop down list. These values are effective only for Input type modes. If enabled (the default), the data changes for the pin will be reported. If disabled, no data changes for the pin will be reported.
 
 IMPORTANT NOTE: The Arduino pins are described at the hardware level as being members of an 8 pin port group. Disabling or Enabling a pin will affect all eight members of the pin's group.
 
-Configuring for Tone and Servo operation can interfere with PWM operation. Tone will interfere with PWM output on pins 3 and 11 (on boards other than the Mega). On boards other than the Mega, servo configuration will interfere with PWM functionality on pins 9 and 10. On the Mega, it may interfere with PWM on pins 10 and 11.
+SPECIAL NOTE: Configuring for Tone and Servo operation can interfere with PWM operation. Tone will interfere with PWM output on pins 3 and 11 (on boards other than the Mega). On boards other than the Mega, servo configuration will interfere with PWM functionality on pins 9 and 10. On the Mega, it may interfere with PWM on pins 10 and 11.
 
 ###Debugging Values
 | Debugger Value | Explanation |
