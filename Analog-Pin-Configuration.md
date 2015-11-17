@@ -6,9 +6,9 @@ This command block configures an analog input pin (pins marked with an Arduino'A
 
 Enter the pin number without the letter 'A', for example to enter pin A5, just enter 5.
 
-The drop down list on the left side of this block allows you to select whether or not to have data changes reported to the [Analog Read block](https://github.com/MrYsLab/s2aio/wiki/Analog-Read). 
+The drop down list on the left side of this block allows you to select whether or not to have data changes reported to the [Analog Read block](https://github.com/MrYsLab/s2aio/wiki/Analog-Read). If enabled is selected, all updates can be retrieved from Analog Read. If disabled is selected, the Analog Block will show the last value received before reporting was disabled.
 
-For analog pins, unlike digital pins, enable/disable is specific to the designated pin and not a group of pins.
+For analog pins, unlike digital pins, enable/disable is specific to the designated pin and not a group of pins. Enabling or disabling only affects the pin selected and no others.
 
 ###Debugging Values
 | Debugger Value | Explanation |
