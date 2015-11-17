@@ -2,10 +2,13 @@
 
 **Snap! tab location**: Sensing tab.
 
-This reporter block will report the latest analog value for the selected pin. Its value is normally "assigned" to a data block for use and read in a loop. A small delay is sometimes added to the loop to lessen the burden on the CPU. The data value may also be tested using a conditional block, e.g. If/Then.
+This reporter block will report the latest analog value for the selected pin. Its value is normally "assigned" to a data block for use and read in a loop. A small delay is sometimes added to the loop to lessen the burden on the CPU. 
 
 ![](https://github.com/MrYsLab/s2aio/blob/master/images/examples/analogRead.png)
 
+The data value may also be tested using a conditional block, e.g. If/Then.
+
+![](https://github.com/MrYsLab/s2aio/blob/master/images/examples/analogRead2.png)
 
 ###Debugging Values
 | Debugger Value | Explanation |
