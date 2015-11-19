@@ -18,7 +18,7 @@
   * [Analog Read](https://github.com/MrYsLab/s2aio/wiki/Analog-Read)
   * [Digital Read](https://github.com/MrYsLab/s2aio/wiki/Digital-Read)
   * [Debugger](https://github.com/MrYsLab/s2aio/wiki/Debugger)
-    *[Summary of Error Codes](https://github.com/MrYsLab/s2aio/blob/master/s2aio/miscellaneous/errors.txt)
+     * [Summary of Error Codes](https://github.com/MrYsLab/s2aio/blob/master/s2aio/miscellaneous/errors.txt)
 * Examples
   * [Blink](https://github.com/MrYsLab/s2aio/wiki/Blink)
   * [Using a Sonar Device](https://github.com/MrYsLab/s2aio/wiki/Using-a-Sonar-Device)
