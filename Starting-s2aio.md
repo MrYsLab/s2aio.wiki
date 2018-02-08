@@ -1,6 +1,7 @@
 The s2aio command accepts the following options:
 ```
-usage: s2aio [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT] [-b BASE_PATH] [-v]
+usage: s2aio [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT] [-b BASE_PATH]
+             [-s SLEEPER] [-v]
 
 optional arguments:
   -h, --help    show this help message and exit
@@ -11,7 +12,9 @@ optional arguments:
   -p COMPORT    Arduino COM port - e.g. /dev/ttyACMO or COM3
   -b BASE_PATH  Python File Path - e.g. /usr/local/lib/python3.5/dist-
                 packages/s2aio
+  -s SLEEPER    Set timeout to allow Scratch to initialize.
   -v            Print version and Python path
+
 ```
 
 **IMPORTANT NOTE:** The **language** option is only available for Scratch clients.
