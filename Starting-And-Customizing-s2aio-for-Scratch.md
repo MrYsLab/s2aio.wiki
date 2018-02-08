@@ -55,6 +55,9 @@ Example:
 
 `s2aio -b /usr/local/lib/python3.5/dist-packages/s2aio`
 
+### SLEEPER OPTION
+This option sets the number of seconds to wait before determining if Scratch has successfully launched. Some older computers take longer to launch the Scratch program and this helps to give them time to do so.
+
 ### VERSION OPTION
 The -v option will print both the s2aio version number and the Python path to the s2aio library files.
 ```
