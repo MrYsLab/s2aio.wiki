@@ -8,7 +8,8 @@ This will start Scratch and the default English language programming blocks will
 
 You can affect the start up behavior of s2aio by using its command line options:
 ```
-usage: s2aio [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT] [-b BASE_PATH] [-v]
+usage: s2aio [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT] [-b BASE_PATH]
+             [-s SLEEPER] [-v]
 
 optional arguments:
   -h, --help    show this help message and exit
@@ -19,7 +20,9 @@ optional arguments:
   -p COMPORT    Arduino COM port - e.g. /dev/ttyACMO or COM3
   -b BASE_PATH  Python File Path - e.g. /usr/local/lib/python3.5/dist-
                 packages/s2aio
+  -s SLEEPER    Set timeout to allow Scratch to initialize.
   -v            Print version and Python path
+
 ```
 ### CLIENT OPTION
 The default client is **Scratch**. If you wish to launch **Snap!** on your internet browser, use the _**-c snap**_ option. For more information on using Snap!, see [Starting s2aio for Snap!](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!)
