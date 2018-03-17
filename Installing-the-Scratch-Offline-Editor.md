@@ -1,6 +1,6 @@
 For Windows and Mac users, go to the Scratch download page, and follow the installation directions for your operating system.
 
-Linux installations of Sccratch as of late (March 2018) have been unsuccessful for both 32 and 64 bit versions of Linux.
+Linux installations of Scratch as of late (March 2018) have been unsuccessful for both 32 and 64 bit versions of Linux.
 
 You can try the following, which may work for you:
 
