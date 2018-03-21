@@ -8,8 +8,8 @@ This will start Scratch and the default English language programming blocks will
 
 You can affect the start up behavior of s2aio by using its command line options:
 ```
-usage: s2aio [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT] [-b BASE_PATH]
-             [-s SLEEPER] [-v]
+usage: __main__.py [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT] [-b BASE_PATH]
+                   [-s SLEEPER] [-v] [-r RPI]
 
 optional arguments:
   -h, --help    show this help message and exit
@@ -22,6 +22,7 @@ optional arguments:
                 packages/s2aio
   -s SLEEPER    Set timeout to allow Scratch to initialize.
   -v            Print version and Python path
+  -r RPI        Set to TRUE to run on a Raspberry Pi
 
 ```
 ### CLIENT OPTION
@@ -60,6 +61,11 @@ This option sets the number of seconds to wait before determining if Scratch has
 
 ### VERSION OPTION
 The -v option will print both the s2aio version number and the Python path to the s2aio library files.
+
+### RPI OPTION
+If you are running Debian on a Raspberry Pi, set the option to 'true'.
+
+s2aio -r true
 ```
 ~$ s2aio -v
 
