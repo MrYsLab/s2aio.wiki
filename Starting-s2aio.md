@@ -16,6 +16,7 @@ optional arguments:
   -v            Print version and Python path
   -r RPI        Set to TRUE to run on a Raspberry Pi
 
+```
 **IMPORTANT NOTE:** The **language** option is only available for Scratch clients.
 
 For details on starting s2aio for Scratch click [here](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Scratch).
