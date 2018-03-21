@@ -1,7 +1,7 @@
 The s2aio command accepts the following options:
 ```
-usage: s2aio [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT] [-b BASE_PATH]
-             [-s SLEEPER] [-v]
+usage: __main__.py [-h] [-c CLIENT] [-l LANGUAGE] [-p COMPORT] [-b BASE_PATH]
+                   [-s SLEEPER] [-v] [-r RPI]
 
 optional arguments:
   -h, --help    show this help message and exit
@@ -14,8 +14,7 @@ optional arguments:
                 packages/s2aio
   -s SLEEPER    Set timeout to allow Scratch to initialize.
   -v            Print version and Python path
-
-```
+  -r RPI        Set to TRUE to run on a Raspberry Pi
 
 **IMPORTANT NOTE:** The **language** option is only available for Scratch clients.
 
