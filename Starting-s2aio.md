@@ -21,5 +21,4 @@ optional arguments:
 
 For details on starting s2aio for Scratch click [here](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Scratch).
 
-For details on starting s2aio for Snap! click [here]
-(https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap!).
+For details on starting s2aio for Snap! click [here](https://github.com/MrYsLab/s2aio/wiki/Starting-And-Customizing-s2aio-for-Snap).
