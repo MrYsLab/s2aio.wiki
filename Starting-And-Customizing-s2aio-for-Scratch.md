@@ -61,16 +61,17 @@ This option sets the number of seconds to wait before determining if Scratch has
 
 ### VERSION OPTION
 The -v option will print both the s2aio version number and the Python path to the s2aio library files.
-
-### RPI OPTION
-If you are running Debian on a Raspberry Pi, set the option to 'true'.
-
-s2aio -r true
 ```
 ~$ s2aio -v
 
 s2aio version 1.4 - 16 Nov 2015
 Python path = /usr/local/lib/python3.5/dist-packages/s2aio
+```
+
+### RPI OPTION
+If you are running Debian on a Raspberry Pi, set the option to 'true'.
+```
+s2aio -r true
 ```
 
 ## Customizing s2aio Startup Behavior
