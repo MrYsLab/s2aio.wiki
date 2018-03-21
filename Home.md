@@ -23,7 +23,7 @@ Program, control and monitor an [Arduino](https://www.arduino.cc/) board using t
 
 ### **Features**
 * Written in Python using the new Python 3.5 asyncio library. 
-* Cross platform - works with Windows, Mac and Linux.
+* Cross platform - works with Windows, Mac and Linux (including Raspberry Pi Debian).
 * Easy to install.
 * Easy to use.
 
