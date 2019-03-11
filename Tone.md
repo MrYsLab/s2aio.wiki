@@ -8,7 +8,7 @@ Entering a duration of zero will leave the tone activated. Use the no tone comma
 
 You must configure the pin for tone operation by using the [Digital Pin Configuration Block](https://github.com/MrYsLab/s2aio/wiki/Digital-Pin-Configuration) before using this block.
  
-###Debugging Values
+### Debugging Values
 | Debugger Value | Explanation |
 |  -------------- |  ------------ |
 | 0 | No Error |
