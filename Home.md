@@ -18,7 +18,7 @@ Program, control, and monitor an [Arduino](https://www.arduino.cc/) board using 
 * Greek (GR)
 * Korean (KO)
 * Italian (IT)
-* Polish (PO)
+* Polish (PL)
 * Portuguese (PT)
 * Spanish (ES)
 
