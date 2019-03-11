@@ -7,7 +7,7 @@ This command block configures a pin for Digital output.
 
 Enter the pin number and select either zero or one from the right hand side drop down list. 
  
-###Debugging Values
+### Debugging Values
 | Debugger Value | Explanation |
 |  -------------- |  ------------ |
 | 0 | No Error |
