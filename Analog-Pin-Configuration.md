@@ -10,7 +10,7 @@ The drop down list on the left side of this block allows you to select whether o
 
 For analog pins, unlike digital pins, enable/disable is specific to the designated pin and not a group of pins. Enabling or disabling only affects the pin selected and no others.
 
-###Debugging Values
+### Debugging Values
 | Debugger Value | Explanation |
 |  -------------- |  ------------ |
 | 0 | No Error |
