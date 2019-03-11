@@ -8,7 +8,7 @@ Enter the pin number and servo angle.
 
 To use this block, the pin must have been configured for servo operation using the [Digital Pin Configuration block.](https://github.com/MrYsLab/s2aio/wiki/Digital-Pin-Configuration)
  
-###Debugging Values
+### Debugging Values
 | Debugger Value | Explanation |
 |  -------------- |  ------------ |
 | 0 | No Error |
