@@ -10,7 +10,7 @@ The data value may also be tested using a conditional block, e.g. If/Then.
 
 ![](https://github.com/MrYsLab/s2aio/blob/master/images/examples/analogRead2.png)
 
-###Debugging Values 
+### Debugging Values 
 
 (These values are reported for Snap! only - data validation for this block is not possible within Scratch)
 
