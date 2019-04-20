@@ -1,4 +1,4 @@
-To install Python 3.5, go to the [Python home page](https://www.python.org/), and download the 3.5 distribution for your operating system.
+To install Python 3.5 or Greater, go to the [Python home page](https://www.python.org/), and download the 3.x distribution for your operating system.
 
 If you have Python 2.7 installed, you do not need to remove it. 
 
