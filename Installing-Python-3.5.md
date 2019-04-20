@@ -8,4 +8,6 @@ During the installation process, if there is a checkbox to add Python 3.5 to you
 
 ![](https://github.com/MrYsLab/s2aio/blob/master/images/pythonInstall.png)
 
+Click on "Install Now".
+
 After installation, open a command window and type: **python -V**. You should see **Python 3.5.0** or something similar.
