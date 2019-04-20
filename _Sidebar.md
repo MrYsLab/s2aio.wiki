@@ -1,6 +1,6 @@
 * [Home](https://github.com/MrYsLab/s2aio/wiki)
 * Before You Install s2aio
-  * [Installing Python 3.5](https://github.com/MrYsLab/s2aio/wiki/Installing-Python-3.5)
+  * [Installing Python 3.5 or Greater](https://github.com/MrYsLab/s2aio/wiki/Installing-Python-3.5)
   * [Installing the Arduino IDE](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Arduino-IDE)
   * [Installing FirmataPlus On Your Arduino - **THIS IS REQUIRED!**](https://github.com/MrYsLab/pymata-aio/wiki/Uploading-FirmataPlus-to-Arduino)
   * [Installing the Scratch Offline Editor](https://github.com/MrYsLab/s2aio/wiki/Installing-the-Scratch-Offline-Editor)
